@@ -1,7 +1,5 @@
-<p align="center">
-    ![Logo](assets/logo-dark.png#gh-dark-mode-only)
-    ![Logo](assets/logo-light.png#gh-light-mode-only)
-</p>
+![Logo](assets/logo-dark.png#gh-dark-mode-only)
+![Logo](assets/logo-light.png#gh-light-mode-only)
 
 <h1 align="center">Zap</h1>
 
