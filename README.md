@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="assets/zap-logo.png" alt="Zap Logo" width="551" style="border-radius: 6px">
+    ![Logo](assets/logo-dark.png#gh-dark-mode-only)
+    ![Logo](assets/logo-light.png#gh-light-mode-only)
 </p>
 
 <h1 align="center">Zap</h1>
